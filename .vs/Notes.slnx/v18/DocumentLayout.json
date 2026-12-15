@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\chris\\source\\repos\\Notes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\viewmodels\\notesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\viewmodels\\notesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\viewmodels\\aboutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\viewmodels\\aboutviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\viewmodels\\noteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\viewmodels\\noteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\views\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\views\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\views\\allnotes page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\views\\allnotes page.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\views\\allnotes page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\views\\allnotes page.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\views\\notepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\views\\notepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\views\\notepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\views\\notepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\notes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\notes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\views\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\views\\aboutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Notes",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Notes.csproj",
+              "RelativeDocumentMoniker": "Notes\\Notes.csproj",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Notes.csproj",
+              "RelativeToolTip": "Notes\\Notes.csproj",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-14T10:18:54.292Z",
+              "IsPinned": true,
+              "OwnerCaption": "Notes"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "Notes\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\AppShell.xaml.cs",
+              "RelativeToolTip": "Notes\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:16:54.456Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "NotePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\NotePage.xaml.cs",
+              "RelativeDocumentMoniker": "Notes\\Views\\NotePage.xaml.cs",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\NotePage.xaml.cs",
+              "RelativeToolTip": "Notes\\Views\\NotePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:55:57.197Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AboutPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\AboutPage.xaml.cs",
+              "RelativeDocumentMoniker": "Notes\\Views\\AboutPage.xaml.cs",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\AboutPage.xaml.cs",
+              "RelativeToolTip": "Notes\\Views\\AboutPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:48:05.828Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AboutPage.xaml",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\AboutPage.xaml",
+              "RelativeDocumentMoniker": "Notes\\Views\\AboutPage.xaml",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\AboutPage.xaml",
+              "RelativeToolTip": "Notes\\Views\\AboutPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T07:48:03.814Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\AppShell.xaml",
+              "RelativeDocumentMoniker": "Notes\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\AppShell.xaml",
+              "RelativeToolTip": "Notes\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T07:47:34.179Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\App.xaml",
+              "RelativeDocumentMoniker": "Notes\\App.xaml",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\App.xaml",
+              "RelativeToolTip": "Notes\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T07:47:33.227Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotePage.xaml",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\NotePage.xaml",
+              "RelativeDocumentMoniker": "Notes\\Views\\NotePage.xaml",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\NotePage.xaml",
+              "RelativeToolTip": "Notes\\Views\\NotePage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T07:47:24.736Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AllNotes Page.xaml",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\AllNotes Page.xaml",
+              "RelativeDocumentMoniker": "Notes\\Views\\AllNotes Page.xaml",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\AllNotes Page.xaml",
+              "RelativeToolTip": "Notes\\Views\\AllNotes Page.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T07:47:13.542Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\NotesViewModel.cs",
+              "RelativeDocumentMoniker": "Notes\\ViewModels\\NotesViewModel.cs",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\NotesViewModel.cs",
+              "RelativeToolTip": "Notes\\ViewModels\\NotesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:35:07.05Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NoteViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\NoteViewModel.cs",
+              "RelativeDocumentMoniker": "Notes\\ViewModels\\NoteViewModel.cs",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\NoteViewModel.cs",
+              "RelativeToolTip": "Notes\\ViewModels\\NoteViewModel.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:41:02.062Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AllNotes Page.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\AllNotes Page.xaml.cs",
+              "RelativeDocumentMoniker": "Notes\\Views\\AllNotes Page.xaml.cs",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Views\\AllNotes Page.xaml.cs",
+              "RelativeToolTip": "Notes\\Views\\AllNotes Page.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:49:20.651Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Note.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Models\\Note.cs",
+              "RelativeDocumentMoniker": "Notes\\Models\\Note.cs",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Models\\Note.cs",
+              "RelativeToolTip": "Notes\\Models\\Note.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:34:55.025Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AboutViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\AboutViewModel.cs",
+              "RelativeDocumentMoniker": "Notes\\ViewModels\\AboutViewModel.cs",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\AboutViewModel.cs",
+              "RelativeToolTip": "Notes\\ViewModels\\AboutViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:47:38.737Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\.gitignore",
+              "RelativeDocumentMoniker": "Notes\\.gitignore",
+              "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\.gitignore",
+              "RelativeToolTip": "Notes\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-14T07:47:30.516Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
