@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\chris\\source\\repos\\Notes\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\viewmodels\\notesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\viewmodels\\notesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -13,10 +17,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\viewmodels\\noteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\viewmodels\\noteviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|solutionrelative:notes\\models\\note.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{09DB0DB2-D3BC-0D31-6864-40281084B72A}|Notes\\Notes.csproj|c:\\users\\chris\\source\\repos\\notes\\notes\\views\\aboutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -70,7 +70,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 11,
+          "SelectedChildIndex": 15,
           "Children": [
             {
               "$type": "Document",
@@ -85,6 +85,10 @@
               "WhenOpened": "2026-12-14T10:18:54.292Z",
               "IsPinned": true,
               "OwnerCaption": "Notes"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
             },
             {
               "$type": "Bookmark",
@@ -200,7 +204,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "NotesViewModel.cs",
               "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\NotesViewModel.cs",
               "RelativeDocumentMoniker": "Notes\\ViewModels\\NotesViewModel.cs",
@@ -214,7 +218,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "NoteViewModel.cs",
               "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\NoteViewModel.cs",
               "RelativeDocumentMoniker": "Notes\\ViewModels\\NoteViewModel.cs",
@@ -240,20 +244,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
               "Title": "Note.cs",
               "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Models\\Note.cs",
               "RelativeDocumentMoniker": "Notes\\Models\\Note.cs",
               "ToolTip": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\Models\\Note.cs",
               "RelativeToolTip": "Notes\\Models\\Note.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBkAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-14T07:34:55.025Z",
+              "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "AboutViewModel.cs",
               "DocumentMoniker": "C:\\Users\\chris\\source\\repos\\Notes\\Notes\\ViewModels\\AboutViewModel.cs",
               "RelativeDocumentMoniker": "Notes\\ViewModels\\AboutViewModel.cs",
